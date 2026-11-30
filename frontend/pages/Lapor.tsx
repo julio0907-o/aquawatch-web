@@ -91,6 +91,26 @@ export default function Lapor({
     <AppLayout title="Lapor – AquaWatch">
       <h1>Lapor masalah air</h1>
       <p className="lead">Laporan Anda membantu petugas memeriksa titik yang bermasalah.</p>
+      <div
+  className="panel"
+  style={{
+    maxWidth: "560px",
+    marginTop: "16px",
+    borderLeft: "6px solid var(--brand)",
+  }}
+>
+  <h2 style={{ fontSize: "1rem", marginBottom: "4px" }}>
+    Kontak Darurat &amp; Jam Layanan Petugas
+  </h2>
+  <p style={{ margin: "4px 0", fontSize: "0.95rem" }}>
+    Untuk kondisi darurat pencemaran berat atau saluran jebol, hubungi Posko
+    Siaga Air di <strong>0812-3456-7890</strong> atau WhatsApp{" "}
+    <strong>0812-9876-5432</strong>.
+  </p>
+  <span className="muted">
+    Jam operasional verifikasi laporan warga: Senin – Minggu, pukul 07.00 – 21.00 WIB.
+  </span>
+</div>
 
       {saved && (
         <div className="note ok" role="status">
