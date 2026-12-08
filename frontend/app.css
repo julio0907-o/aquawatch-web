@@ -244,3 +244,21 @@ td.v-bahaya  { color: var(--bahaya);  font-weight: 700; }
     outline-color: #fff;
   }
 }
+
+@media (min-width: 1280px) {
+  .nav-inner {
+    display: flex;
+    height: 100%;
+  }
+
+  .links {
+    display: flex;
+    flex: 1;
+  }
+
+  .nav-profile {
+    margin-top: auto !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 8px;
+  }
+}

@@ -21,7 +21,7 @@ class DatabaseSeeder extends Seeder
             ]
         );
 
-        // 2. Isi 6 sensor dan 7 hari riwayatnya (sama persis dengan lib/data.ts)
+        // 2. Isi 6 sensor dan 7 hari riwayat
         $days = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
         $w = [0.1, 0, -0.1, 0.05, 0.15, -0.05, 0];
 

@@ -1,8 +1,8 @@
-// Logo AquaWatch: tetesan air dengan lambang sinyal sensor di dalamnya
+// Logo AquaWatch
 export default function Logo({
   size = 32,
-  drop = "#7FC4F0", // warna tetesan
-  mark = "#0A2F5C", // warna titik dan garis sinyal
+  drop = "#7FC4F0", 
+  mark = "#0A2F5C", 
 }: {
   size?: number;
   drop?: string;

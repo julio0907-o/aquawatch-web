@@ -42,6 +42,13 @@ function NavIcon({ name }: { name: string }) {
           <path d="M16.5 7a7 7 0 0 1 0 10" />
         </svg>
       );
+    case "profil":
+      return (
+        <svg {...props}>
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 20a8 8 0 0 1 16 0" />
+        </svg>
+      );
     default:
       return (
         <svg {...props}>
@@ -62,6 +69,7 @@ const LINKS = [
 
 export default function Nav() {
   const { url } = usePage();
+  const isProfilActive = url.startsWith("/profil");
 
   return (
     <header className="nav">
@@ -89,6 +97,15 @@ export default function Nav() {
               </Link>
             );
           })}
+
+          <Link
+            href="/profil"
+            className="nav-profile"
+            aria-current={isProfilActive ? "page" : undefined}
+          >
+            <NavIcon name="profil" />
+            <span>Profil</span>
+          </Link>
         </nav>
       </div>
     </header>
